@@ -1,0 +1,5 @@
+/Users/yana/Shop/venv/lib/python3.9/site-packages/pydantic/_internal/_fields.py:184: UserWarning: Field name "count" shadows an attribute in parent "Document"; 
+  warnings.warn(
+/Users/yana/Shop/venv/lib/python3.9/site-packages/pydantic/_internal/_fields.py:184: UserWarning: Field name "sum" shadows an attribute in parent "Document"; 
+  warnings.warn(
+WARNING:  You must pass the application as an import string to enable 'reload' or 'workers'.
